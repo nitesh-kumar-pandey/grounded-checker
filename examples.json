@@ -1,0 +1,26 @@
+[
+  {
+    "name": "supported",
+    "reference": "Customers may return unopened items within 30 days of purchase. Refunds are issued to the original payment method.",
+    "answer": "Customers may return unopened items within 30 days of purchase.",
+    "expected": ["SUPPORTED"]
+  },
+  {
+    "name": "unsupported",
+    "reference": "Customers may return unopened items within 30 days of purchase. Refunds are issued to the original payment method.",
+    "answer": "Customers receive a full refund within 24 hours, even for opened items.",
+    "expected": ["NOT SUPPORTED"]
+  },
+  {
+    "name": "in-between",
+    "reference": "Customers may return unopened items within 30 days of purchase. Refunds are issued to the original payment method.",
+    "answer": "Customers return all goods within 30 days for store credit.",
+    "expected": ["UNCERTAIN"]
+  },
+  {
+    "name": "mixed",
+    "reference": "Customers may return unopened items within 30 days of purchase. Refunds are issued to the original payment method.",
+    "answer": "Customers may return unopened items within 30 days of purchase. Shipping is always free.",
+    "expected": ["SUPPORTED", "NOT SUPPORTED"]
+  }
+]
